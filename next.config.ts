@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
   devIndicators: false,
   experimental: {
     serverActions: { bodySizeLimit: "12mb" },
+    agentUpgrade: "security",
   },
   webpack(config, { dev }) {
     if (dev)
